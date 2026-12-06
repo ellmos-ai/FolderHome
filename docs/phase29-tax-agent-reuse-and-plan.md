@@ -11,7 +11,7 @@ The separate clean `steuer-assistent` checkout was checked read‑only:
 
 | Feature | Finding |
 |---|---|
-| Repository | `https://github.com/ellmos-ai/steuer-assistent.git` |
+| Repository | `https://github.com/open201miles/steuer-assistent.git` |
 | Revision | `5d39aeec98bf0a5734bf07dc35a58aa9e1331309` |
 | Package version | `0.2.3` |
 | License | MIT |

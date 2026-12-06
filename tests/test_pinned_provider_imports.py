@@ -142,7 +142,7 @@ def test_pinned_ellmos_scheduler_src_import_does_not_create_a_store(tmp_path):
         plugin_id="ellmos-scheduler",
         name="ellmos-scheduler",
         version="0.3.1",
-        source_repository="https://github.com/ellmos-ai/ellmos-scheduler.git",
+        source_repository="https://github.com/open201miles/201miles-scheduler.git",
         source_revision="d5103b9a733701f6db80dd08cfae408bf0af8ac5",
         license_id="MIT",
         interface_version="folderhome.plugin.v1",

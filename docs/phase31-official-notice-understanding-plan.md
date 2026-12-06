@@ -11,7 +11,7 @@ For Phase 31, the central skills inventory and the existing `law-checker` were e
 
 | Inventory | Revision | Finding | Usage |
 |---|---|---|---|
-| `ellmos-ai/skills` | `0317f32310eed11d21f603cb6f22a689485af226` | local checkout clean, but one commit behind upstream | method reference via the `law-checker` pointer |
+| `open201miles/skills` | `0317f32310eed11d21f603cb6f22a689485af226` | local checkout clean, but one commit behind upstream | method reference via the `law-checker` pointer |
 | `ellmos-ai/law-checker` | `330fe47b3621c69ec824cd05ca5b283e107f9eaf` | checkout one commit behind upstream and externally modified | no runtime binding |
 | `doc-services` | `e5f46f53d0a19c7d49229bcf049c1b5f0045f0c2` | pinned, clean provider | local text extraction without OCR |
 

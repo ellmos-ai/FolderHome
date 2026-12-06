@@ -14,7 +14,7 @@ Es existiert kein passender extrahierter Leistungsprüfer:
 
 | Bestand | Revision | Befund | Verwendung |
 |---|---|---|---|
-| `ellmos-ai/skills` | `0317f32310eed11d21f603cb6f22a689485af226` | `foerderplaner` plant pädagogische Förderung | keine fachliche Runtime |
+| `open201miles/skills` | `0317f32310eed11d21f603cb6f22a689485af226` | `foerderplaner` plant pädagogische Förderung | keine fachliche Runtime |
 | BACH | `9ff3df23d6e8e27b9c9eaad71f2430923224d4d9` | allgemeine alte Sozialrechts-Wikiseiten, keine sichere Vorcheck-API | kein Import, kein kopierter Code |
 | extrahierte OneDrive-Module | gezielte Namenssuche 2026-08-22 | kein Förder-/Sozialleistungsprovider gefunden | neue Kapsel erforderlich |
 
