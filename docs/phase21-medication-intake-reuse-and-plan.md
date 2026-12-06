@@ -24,7 +24,7 @@ Not loaded are the global DB singleton, direct `UPDATE`/`DELETE` operations, the
 
 ### Gesundheit‑Skill and Health‑Assist‑Bundle
 
-- `gesundheit` 2.0.0, repository `ellmos-ai/skills`, revision `0317f32310eed11d21f603cb6f22a689485af226`, MIT
+- `gesundheit` 2.0.0, repository `open201miles/skills`, revision `0317f32310eed11d21f603cb6f22a689485af226`, MIT
 - Health‑Assist‑Bundle 1.0.0: registered declarative draft without runtime authority
 
 Only explicitly provided information, factual organization and the “organization only” boundary are reused. Diagnosis, therapy, prescription and dose decision remain excluded.

@@ -29,7 +29,7 @@ def _plugin() -> PluginDescriptor:
         plugin_id="steuer-assistent",
         name="steuer-assistent",
         version="0.2.3",
-        source_repository="https://github.com/ellmos-ai/steuer-assistent.git",
+        source_repository="https://github.com/open201miles/steuer-assistent.git",
         source_revision=REVISION,
         license_id="MIT",
         interface_version="folderhome.plugin.v1",

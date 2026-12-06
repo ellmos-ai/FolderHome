@@ -31,7 +31,7 @@ implizites `datetime.now()` und automatische Bestandsreduktion.
 
 ### Gesundheit-Skill und Health-Assist-Bundle
 
-- `gesundheit` 2.0.0, Repository `ellmos-ai/skills`, Revision
+- `gesundheit` 2.0.0, Repository `open201miles/skills`, Revision
   `0317f32310eed11d21f603cb6f22a689485af226`, MIT
 - Health-Assist-Bundle 1.0.0: registrierter deklarativer Entwurf ohne
   Runtime-Autorität

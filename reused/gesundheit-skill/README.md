@@ -2,7 +2,7 @@
 
 **English** | [Deutsch](./README.de.md)
 
-- Repository: `https://github.com/ellmos-ai/skills.git`
+- Repository: `https://github.com/open201miles/skills.git`
 - reviewed revision: `0317f32310eed11d21f603cb6f22a689485af226`
 - Skill: `skills/assist/gesundheit/SKILL.md`, Version 2.0.0
 - License: MIT

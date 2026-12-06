@@ -9,7 +9,7 @@ Checkout von `https://github.com/ellmos-ai/law-checker.git`, gepinnt auf Revisio
 bestanden am 2026-08-22.
 
 Der zugehörige Pointer im zentralen Repository
-`https://github.com/ellmos-ai/skills.git` wurde auf Revision
+`https://github.com/open201miles/skills.git` wurde auf Revision
 `0317f32310eed11d21f603cb6f22a689485af226` geprüft. Auch dieser lokale
 Checkout ist einen Commit hinter Upstream. Der Skill beschreibt den
 `law-checker` als erste Orientierung, nicht als Anwalt oder verlässlichen

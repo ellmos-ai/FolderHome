@@ -9,7 +9,7 @@ default_mode = "dry-run"
 live_enabled = false
 
 [source]
-repository = "https://github.com/ellmos-ai/steuer-assistent.git"
+repository = "https://github.com/open201miles/steuer-assistent.git"
 revision = "5d39aeec98bf0a5734bf07dc35a58aa9e1331309"
 committed_at = "2026-08-17"
 

@@ -9,7 +9,7 @@ default_mode = "dry-run"
 live_enabled = false
 
 [source]
-repository = "https://github.com/ellmos-ai/ellmos-scheduler.git"
+repository = "https://github.com/open201miles/201miles-scheduler.git"
 revision = "d5103b9a733701f6db80dd08cfae408bf0af8ac5"
 committed_at = "2026-08-25"
 

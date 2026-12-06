@@ -11,7 +11,7 @@ There is no suitable extracted benefit checker:
 
 | Inventory | Revision | Finding | Use |
 |---|---|---|---|
-| `ellmos-ai/skills` | `0317f32310eed11d21f603cb6f22a689485af226` | `foerderplaner` plans educational funding | no professional runtime |
+| `open201miles/skills` | `0317f32310eed11d21f603cb6f22a689485af226` | `foerderplaner` plans educational funding | no professional runtime |
 | BACH | `9ff3df23d6e8e27b9c9eaad71f2430923224d4d9` | general old social law wiki pages, no reliable pre‑screen API | no import, no copied code |
 | extracted OneDrive modules | targeted name search 2026-08-22 | no benefit/social service provider found | new capsule required |
 

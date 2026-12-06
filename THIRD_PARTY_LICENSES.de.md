@@ -9,14 +9,14 @@
 
 | Komponente | Repository | Revision | Lizenz | Einbindung |
 |---|---|---|---|---|
-| ellmos-scheduler 0.3.1 | `https://github.com/ellmos-ai/ellmos-scheduler.git` | `d5103b9a733701f6db80dd08cfae408bf0af8ac5` | MIT | Unveränderter optionaler Provider; freigabegesicherte App-Registrierung, Einzeljob-Consumer und lesende Job-/Historienschnittstelle; kein kopierter Code oder automatischer Dienststart |
+| ellmos-scheduler 0.3.1 | `https://github.com/open201miles/201miles-scheduler.git` | `d5103b9a733701f6db80dd08cfae408bf0af8ac5` | MIT | Unveränderter optionaler Provider; freigabegesicherte App-Registrierung, Einzeljob-Consumer und lesende Job-/Historienschnittstelle; kein kopierter Code oder automatischer Dienststart |
 | file-collect-sort-action | `https://github.com/ellmos-ai/file-collect-sort-action.git` | `8ebac2739c11c6a041abdd7b30131cef648b4753` | MIT | Gepinntes Plugin-Manifest |
 | HungryCall | `https://github.com/ellmos-ai/hungrycall.git` | `9ae58c4acb31070dcf2e3fc468cff1c80c9a7e9c` | MIT | Gepinntes Plugin-Manifest |
 | Ringedingeding | `https://github.com/ellmos-ai/ringedingeding.git` | `94ae1f1e028be5aaf100baafadc18b64ff0940a2` | MIT | Gepinntes Plugin-Manifest |
 | doc-services | Lokaler Checkout ohne Remote | `e5f46f53d0a19c7d49229bcf049c1b5f0045f0c2` | MIT | Gepinntes Plugin-Manifest und Extraktions-Bridge |
 | KnowledgeDigest | `https://github.com/file-bricks/knowledgedigest.git` | `7040c66aa9326975ad81c156acf0d49fd5dca60f` | MIT | Gepinntes Plugin-Manifest sowie Index- und Such-Bridge |
-| report-forge | `https://github.com/ellmos-ai/report-forge.git` | `355acb5ff1abe41b384a0d1e3a00925e6ac86215` | MIT | Gepinntes lokales Korrespondenz-Rendering; Distributionsversion 1.1.4 und Laufzeitversion 1.1.0 getrennt geprüft; kein Quellcode kopiert |
-| ai-media-editor | `https://github.com/ellmos-ai/ai-media-editor.git` | `4e4c79d8c16a117bf69c0f72ad946575110a6b84` | MIT | Revisionsgebundener Medien-Handoff; keine Medienausführung im Artefaktplan |
+| report-forge | `https://github.com/open201miles/report-forge.git` | `355acb5ff1abe41b384a0d1e3a00925e6ac86215` | MIT | Gepinntes lokales Korrespondenz-Rendering; Distributionsversion 1.1.4 und Laufzeitversion 1.1.0 getrennt geprüft; kein Quellcode kopiert |
+| ai-media-editor | `https://github.com/open201miles/ai-media-editor.git` | `4e4c79d8c16a117bf69c0f72ad946575110a6b84` | MIT | Revisionsgebundener Medien-Handoff; keine Medienausführung im Artefaktplan |
 | MailProcessor | `https://github.com/doc-bricks/MailProcessor.git` | `704575901b8b526dcd1436a86d6f42818b4079cd` | MIT | Suite-Launcher; kein FolderHome-Runtime-Connector |
 | UniversalDocsGrabber | `https://github.com/doc-bricks/UniversalDocsGrabber.git` | `0ccd03455b63acbca6e71cc48ba464f208a759cd` | MIT | Vorgesehener IMAP-Dokumentprovider; lokaler Checkout aktuell blockiert |
 | UniversalMailCleaner | `https://github.com/doc-bricks/UniversalMailCleaner.git` | `85de4dd2e84c499152b09d4e5688332ff3bb2ed4` | MIT | Getrennte Postfachbereinigung; nicht Teil des read-only Ingests |
@@ -28,14 +28,14 @@
 | ReportLab | PyPI-Paket `reportlab` | `>=4.0`, geprüft mit `5.0.1` | BSD | Optionale deterministische Text-zu-PDF-Neusetzung |
 | resvg-py | `https://github.com/baseplate-admin/resvg-py` | `resvg-py==0.5.0` | MIT | Lokaler SVG-zu-PNG-Export nur zur Entwicklung; Paketquellen, Binärdatei und Systemschriften werden nicht mitgeliefert |
 | llm-note | `https://github.com/doc-bricks/llm-note.git` | `b5fe59fc155ded9603566aa0fb920a53181a2426` | MIT | Gepinnter lokaler Notizstore über öffentliche Write-API und schemafesten read-only Adapter |
-| steuer-assistent | `https://github.com/ellmos-ai/steuer-assistent.git` | `5d39aeec98bf0a5734bf07dc35a58aa9e1331309` | MIT | Gepinnter lokaler Belegstore und private ZIP-Arbeitsunterlage über öffentliche Provider-API |
+| steuer-assistent | `https://github.com/open201miles/steuer-assistent.git` | `5d39aeec98bf0a5734bf07dc35a58aa9e1331309` | MIT | Gepinnter lokaler Belegstore und private ZIP-Arbeitsunterlage über öffentliche Provider-API |
 | BACH Wetter/Newspaper/Daily Agent | `https://github.com/ellmos-ai/bach.git` | `9ff3df23d6e8e27b9c9eaad71f2430923224d4d9` | MIT | Ausschließlich Designreferenz; fremd veränderter Monolith wird nicht als FolderHome-Runtime geladen und kein Code kopiert |
 | law-checker | `https://github.com/ellmos-ai/law-checker.git` | `a5b0cd51bc3666962f2fae8017c855dea0a712a2` | MIT | Unveränderter read-only Registry-/Quellenprovider; kein Code kopiert, kein Agentenworkflow importiert |
 | UpToday | Lokaler Checkout ohne Remote | `7582ca87e17e458bb99a7379d2c54003c15415a4` | MIT | Designreferenz für Inventar/Medikation und getesteter ICS-Dateihandoff; kein Runtime-Import |
 | Routinika | Lokaler OneDrive-Bestand | `portable_bundle.py` SHA-256 `3168d7bca9d1fdfcb8cf437a60fa475fa39fa58a6804fe50a132ea03df35b7e2` | vor Distribution zu prüfen | Hashgebundene Bundle-Designreferenz; kein Live-Connector und kein kopierter Code |
 | Google Calendar Skill 1.2.5 | Lokales Plugin-Paket | `google-calendar-skill@1.2.5` | paketgebundener Bestand | Agentischer Handoff; kein kopierter Code und kein Live-Aufruf in Phase 27 |
 | google-auth | `https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth` | `>=2.38,<3`, geprüft mit `2.57.1` | Apache-2.0 | Optionales `folderhome[calendar]`; lädt vorhandene private OAuth-Zustimmung und erneuert Tokens nur nach Freigabe; nativer Calendar-v3-HTTPS-Transport ist FolderHome-Code, kein kopierter Skill-Code |
-| gesundheit-Skill 2.0.0 | `https://github.com/ellmos-ai/skills.git` | `0317f32310eed11d21f603cb6f22a689485af226` | MIT | Designreferenz für bereitgestellte Gesundheitsinformationen und Organisationsgrenzen |
+| gesundheit-Skill 2.0.0 | `https://github.com/open201miles/skills.git` | `0317f32310eed11d21f603cb6f22a689485af226` | MIT | Designreferenz für bereitgestellte Gesundheitsinformationen und Organisationsgrenzen |
 | docs-analysis 1.0.0 | Lokaler, aus BACH extrahierter Skill | Stand 2026-03-15 | MIT / projektinterner Bestand | Anforderungs- und Code-Differenzmethode für Phase 22; kein Runtime-Import |
 | project-docs | Lokales internes project-docs-Template | Stand 2026-08-21 | Projektinterner Bestand | Doku-Grundgerüst |
 | ellmos mail-connector | Lokales Modul `.MODULES/.CONNECTORS/mail-connector` | Designreferenz, bewusst nicht gepinnt | MIT | Verbindungslebenszyklus, Modified-UTF-7-Ordnernamen und zweiwegige Passwortauflösung als Muster übernommen; kein Code importiert und keine Revision gepinnt, daher kann kein Checkout wegdriften |
